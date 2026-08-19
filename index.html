@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nykaa Luxe — Chennai | Luxury Cosmetics &amp; Beauty Store</title>
+<meta name="description" content="Nykaa Luxe at Express Avenue Mall, Thousand Lights, Chennai. Curated luxury skincare, makeup, fragrance, haircare and gift sets from 250+ global brands. 4.8 rated. Open daily 10 AM – 10 PM.">
+<meta property="og:title" content="Nykaa Luxe — Chennai | Luxury Beauty &amp; Cosmetics">
+<meta property="og:description" content="Express Avenue Mall, Thousand Lights, Chennai. Luxury beauty, curated from 250+ global brands. Open daily 10 AM – 10 PM.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1709477542149-f4e0e21d590b?auto=format&fit=crop&w=1200&q=80">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nykaa Luxe — Chennai | Luxury Beauty &amp; Cosmetics">
+<meta name="twitter:description" content="Express Avenue Mall, Thousand Lights, Chennai. Luxury beauty, curated from 250+ global brands.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230D0B0F'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='26' fill='%23E91E8C' text-anchor='middle' font-style='italic'%3ENL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0D0B0F;
+  --bg2:#121016;
+  --surface:#17131B;
+  --surface2:#1E1924;
+  --ink:#F4EEF6;
+  --muted:#B7ACBE;
+  --dim:#8A7F92;
+  --fuchsia:#E91E8C;
+  --fuchsia2:#FF4DAD;
+  --champagne:#E9C891;
+  --line:rgba(233,30,140,.16);
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --sans:'Outfit',system-ui,-apple-system,sans-serif;
+  --shadow:0 24px 60px -20px rgba(0,0,0,.65);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:300;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.sec{max-width:1120px;margin:0 auto;padding:96px 24px}
+.hsec{max-width:1120px;margin:0 auto;padding:120px 24px}
+@media(max-width:560px){.sec{padding:64px 0}.hsec{padding:64px 0}.sec,.hsec{width:100%;max-width:100%;padding-left:20px;padding-right:20px}}
+
+.kicker{font-size:.72rem;letter-spacing:.34em;text-transform:uppercase;color:var(--fuchsia2);font-weight:500;margin-bottom:18px;display:flex;align-items:center;gap:12px}
+.kicker::before{content:"";width:28px;height:1px;background:linear-gradient(90deg,var(--fuchsia),transparent)}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;letter-spacing:.01em}
+.lead{color:var(--muted);max-width:56ch;font-size:1.05rem}
+
+/* ---------- Preloader ---------- */
+#preloader{position:fixed;inset:0;z-index:9999;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;transition:opacity .6s ease,visibility .6s}
+#preloader.done{opacity:0;visibility:hidden;pointer-events:none}
+.pre-mark{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-style:italic;font-size:2rem;color:var(--bg);background:linear-gradient(135deg,var(--fuchsia),var(--fuchsia2) 55%,var(--champagne));box-shadow:0 0 60px rgba(233,30,140,.45)}
+.pre-word{font-family:var(--serif);font-style:italic;font-size:1.5rem;letter-spacing:.08em;color:var(--champagne)}
+.pre-bar{width:200px;height:3px;border-radius:99px;background:rgba(233,30,140,.15);overflow:hidden}
+.pre-bar i{display:block;height:100%;width:0%;background:linear-gradient(90deg,var(--fuchsia),var(--champagne));transition:width .2s ease}
+.pre-pct{font-size:.75rem;letter-spacing:.3em;color:var(--dim)}
+
+/* ---------- Nav ---------- */
+nav{position:fixed;top:0;left:0;right:0;z-index:800;transition:background .35s,box-shadow .35s,padding .35s;padding:20px 0}
+nav.scrolled{background:rgba(13,11,15,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.7);padding:12px 0;border-bottom:1px solid rgba(233,30,140,.08)}
+.nav-in{max-width:1120px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:11px;font-family:var(--serif);font-style:italic;font-size:1.45rem;color:var(--ink)}
+.brand b{font-weight:600;font-style:normal;color:var(--champagne)}
+.brand .dot{width:9px;height:9px;border-radius:50%;background:linear-gradient(135deg,var(--fuchsia),var(--fuchsia2));box-shadow:0 0 16px rgba(233,30,140,.8)}
+.nav-links{display:flex;gap:34px;list-style:none;font-size:.86rem;letter-spacing:.06em}
+.nav-links a{color:var(--muted);transition:color .25s;position:relative;padding:4px 0}
+.nav-links a:hover,.nav-links a.active{color:var(--ink)}
+.nav-links a.active::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:1px;background:linear-gradient(90deg,var(--fuchsia),var(--champagne))}
+.nav-cta{font-size:.8rem;letter-spacing:.08em;padding:10px 20px;border-radius:99px;background:linear-gradient(135deg,var(--fuchsia),var(--fuchsia2));color:#fff;font-weight:600;transition:transform .25s,box-shadow .25s}
+.nav-cta:hover{transform:translateY(-1px);box-shadow:0 12px 30px -10px rgba(233,30,140,.7)}
+.hamb{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:8px}
+.hamb span{width:24px;height:2px;background:var(--ink);border-radius:2px;transition:.3s}
+#mobile-menu{position:fixed;top:0;right:0;bottom:0;width:min(320px,82vw);background:var(--surface);z-index:900;transform:translateX(105%);transition:transform .38s cubic-bezier(.22,1,.36,1);padding:96px 32px 40px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:8px;overflow-y:auto}
+#mobile-menu.open{transform:translateX(0)}
+#mobile-menu a{font-family:var(--serif);font-size:1.6rem;color:var(--muted);padding:12px 0;border-bottom:1px solid rgba(233,30,140,.1);transition:color .2s}
+#mobile-menu a:hover{color:var(--champagne)}
+#scrim{position:fixed;inset:0;background:rgba(5,4,7,.6);backdrop-filter:blur(2px);z-index:850;opacity:0;visibility:hidden;transition:.3s}
+#scrim.show{opacity:1;visibility:visible}
+
+/* ---------- Hero ---------- */
+.hero{min-height:100svh;display:flex;align-items:center;position:relative;padding:140px 24px 90px;overflow:clip}
+.hero::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(52% 42% at 78% 32%,rgba(233,30,140,.22),transparent 70%),
+  radial-gradient(38% 30% at 14% 82%,rgba(233,201,145,.10),transparent 70%),
+  linear-gradient(180deg,rgba(13,11,15,.4),var(--bg));
+  pointer-events:none}
+.hero-grid{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;position:relative;z-index:1}
+.hero-badge{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--champagne);border:1px solid rgba(233,201,145,.35);padding:9px 18px;border-radius:99px;background:rgba(233,201,145,.06);margin-bottom:26px}
+.hero-badge .star{color:var(--fuchsia2);letter-spacing:.2em}
+.hero h1{font-size:clamp(3rem,7vw,5.4rem);font-weight:500}
+.hero h1 em{font-style:italic;background:linear-gradient(120deg,var(--fuchsia2),var(--champagne));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.sub{color:var(--muted);max-width:46ch;margin:26px 0 34px;font-size:1.08rem}
+.hero-ctas{display:flex;gap:16px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 30px;border-radius:99px;font-weight:600;font-size:.9rem;letter-spacing:.05em;transition:.3s;border:1px solid transparent}
+.btn-primary{background:linear-gradient(135deg,var(--fuchsia),var(--fuchsia2));color:#fff;box-shadow:0 18px 44px -14px rgba(233,30,140,.65)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 24px 56px -14px rgba(233,30,140,.85)}
+.btn-ghost{border-color:rgba(233,201,145,.4);color:var(--champagne);background:rgba(233,201,145,.05)}
+.btn-ghost:hover{background:rgba(233,201,145,.12);transform:translateY(-2px)}
+.hero-note{margin-top:22px;font-size:.82rem;color:var(--dim);display:flex;align-items:center;gap:8px}
+.hero-note svg{width:15px;height:15px;color:var(--fuchsia2)}
+.hero-visual{position:relative;display:flex;justify-content:center}
+.hero-blob{position:absolute;width:78%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,rgba(255,77,173,.5),rgba(233,30,140,.12) 60%,transparent);filter:blur(30px);top:6%;left:6%}
+.hero-card{position:relative;width:min(400px,88%);aspect-ratio:3/4;border-radius:26px;overflow:hidden;border:1px solid rgba(255,255,255,.14);box-shadow:var(--shadow);transform:rotate(3deg);transition:transform .15s ease-out}
+.hero-card img{width:100%;height:100%;object-fit:cover}
+.hero-card::after{content:"";position:absolute;inset:0;background:linear-gradient(200deg,rgba(13,11,15,0) 55%,rgba(13,11,15,.55))}
+.chip{position:absolute;z-index:2;background:rgba(18,16,22,.82);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;padding:10px 16px;font-size:.8rem;box-shadow:var(--shadow);display:flex;align-items:center;gap:10px}
+.chip .ic{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:linear-gradient(135deg,var(--fuchsia),var(--fuchsia2))}
+.chip .ic svg{width:16px;height:16px;color:#fff}
+.chip b{display:block;font-weight:600;font-size:.86rem}
+.chip span{color:var(--dim);font-size:.72rem}
+.chip-a{top:10%;left:-6%;animation:float 5s ease-in-out infinite}
+.chip-b{bottom:14%;right:-4%;animation:float 6s ease-in-out infinite .8s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+
+/* ---------- Marquee ---------- */
+.marquee{background:linear-gradient(90deg,var(--fuchsia),var(--fuchsia2) 60%,var(--champagne));overflow:hidden;padding:15px 0;transform:rotate(-1.2deg) scale(1.02);border-block:1px solid rgba(255,255,255,.18)}
+.marquee-track{display:flex;gap:48px;white-space:nowrap;animation:mq 26s linear infinite;width:max-content}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-track span{font-family:var(--serif);font-style:italic;font-size:1.25rem;color:var(--bg);display:flex;align-items:center;gap:48px;font-weight:600}
+.marquee-track span::after{content:"✦";font-style:normal;font-size:.8rem;color:rgba(13,11,15,.7)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ---------- About / bento ---------- */
+.about-head{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:end;margin-bottom:56px}
+.about-head h2{font-size:clamp(2.3rem,4.5vw,3.6rem)}
+.about-head h2 em{font-style:italic;color:var(--fuchsia2)}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(150px,auto);gap:18px}
+.bento-card{position:relative;border-radius:22px;padding:30px;background:var(--surface);border:1px solid rgba(255,255,255,.06);overflow:hidden;transition:transform .3s,border-color .3s}
+.bento-card:hover{transform:translateY(-4px);border-color:var(--line)}
+.bento-story{grid-column:span 2;grid-row:span 2}
+.bento-img{grid-column:span 2;grid-row:span 2;padding:0;overflow:hidden;border:0}
+.bento-img img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.bento-img:hover img{transform:scale(1.06)}
+.bento-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(13,11,15,.72))}
+.bento-img .cap{position:absolute;left:22px;bottom:20px;z-index:2;font-family:var(--serif);font-style:italic;font-size:1.35rem;color:var(--champagne)}
+.stat{grid-column:span 1;display:flex;flex-direction:column;justify-content:flex-end;gap:6px}
+.stat .num{font-family:var(--serif);font-size:2.7rem;line-height:1;color:var(--champagne)}
+.stat .num small{font-size:1.4rem;color:var(--fuchsia2)}
+.stat .lbl{color:var(--dim);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase}
+.bento-story p{color:var(--muted);font-size:.98rem}
+.bento-story p+p{margin-top:14px}
+.bento-story .sig{margin-top:22px;font-family:var(--serif);font-style:italic;font-size:1.3rem;color:var(--fuchsia2)}
+
+/* ---------- Products ---------- */
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;margin-bottom:48px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(2.3rem,4.5vw,3.4rem)}
+.sec-head h2 em{font-style:italic;color:var(--champagne)}
+.sec-head p{color:var(--dim);max-width:34ch;font-size:.9rem}
+.grid6{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pcard{background:var(--surface);border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.06);transform-style:preserve-3d;transition:border-color .3s,box-shadow .3s}
+.pcard:hover{border-color:var(--line);box-shadow:var(--shadow)}
+.pcard .ph{position:relative;aspect-ratio:4/3.1;overflow:hidden}
+.pcard .ph img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.22,1,.36,1)}
+.pcard:hover .ph img{transform:scale(1.09)}
+.pcard .tag{position:absolute;top:14px;left:14px;z-index:2;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;padding:7px 14px;border-radius:99px;background:rgba(13,11,15,.7);backdrop-filter:blur(8px);color:var(--champagne);border:1px solid rgba(233,201,145,.3)}
+.pcard .pb{padding:22px 22px 26px}
+.pcard h3{font-size:1.5rem;margin-bottom:6px}
+.pcard h3 span{color:var(--fuchsia2)}
+.pcard .pd{color:var(--muted);font-size:.88rem}
+.pcard .pw{display:flex;align-items:center;justify-content:space-between;margin-top:18px}
+.pcard .price{font-family:var(--serif);font-style:italic;font-size:1.2rem;color:var(--champagne)}
+.pcard .arrow{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);color:var(--fuchsia2);transition:.3s}
+.pcard:hover .arrow{background:var(--fuchsia);color:#fff;transform:rotate(-45deg)}
+.pcard .arrow svg{width:15px;height:15px}
+
+/* ---------- Gallery ---------- */
+.gallery-grid{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:110px;gap:16px}
+.g-item{position:relative;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.06)}
+.g-item img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.22,1,.36,1)}
+.g-item:hover img{transform:scale(1.08)}
+.g-item::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(13,11,15,.7));opacity:0;transition:.4s}
+.g-item:hover::after{opacity:1}
+.g-item .gl{position:absolute;left:16px;bottom:14px;z-index:2;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--champagne);opacity:0;transform:translateY(8px);transition:.4s}
+.g-item:hover .gl{opacity:1;transform:translateY(0)}
+.g1{grid-column:span 5;grid-row:span 3}
+.g2{grid-column:span 4;grid-row:span 3}
+.g3{grid-column:span 3;grid-row:span 2}
+.g4{grid-column:span 3;grid-row:span 4;grid-row-start:3}
+.g5{grid-column:span 4;grid-row:span 2;grid-row-start:3}
+.g6{grid-column:span 5;grid-row:span 2;grid-row-start:4}
+
+/* ---------- Quote ---------- */
+.quote{position:relative;text-align:center;padding:120px 24px}
+.quote::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(45% 60% at 50% 50%,rgba(233,30,140,.12),transparent 70%);pointer-events:none}
+.quote .mark{font-family:var(--serif);font-size:6rem;line-height:.5;color:var(--fuchsia);opacity:.7}
+.quote blockquote{font-family:var(--serif);font-size:clamp(1.8rem,4vw,2.9rem);font-style:italic;line-height:1.25;max-width:22ch;margin:26px auto 0;color:var(--ink)}
+.quote blockquote::before{content:"\201C";display:block;font-size:4.5rem;line-height:.4;color:var(--fuchsia);opacity:.6;margin-bottom:14px}
+.quote blockquote em{color:var(--champagne)}
+.quote .who{margin-top:26px;font-size:.8rem;letter-spacing:.24em;text-transform:uppercase;color:var(--dim)}
+
+/* ---------- Reviews ---------- */
+.rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rcard{background:var(--surface);border-radius:22px;padding:30px;border:1px solid rgba(255,255,255,.06);display:flex;flex-direction:column;gap:16px;transition:transform .3s,border-color .3s}
+.rcard:hover{transform:translateY(-4px);border-color:var(--line)}
+.rcard .stars{color:var(--champagne);letter-spacing:.2em;font-size:.95rem}
+.rcard p{color:var(--muted);font-size:.94rem;flex:1}
+.rcard .who{display:flex;align-items:center;gap:12px}
+.rcard .av{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-size:1.1rem;color:#fff;background:linear-gradient(135deg,var(--fuchsia),var(--fuchsia2))}
+.rcard .nm{font-size:.9rem;font-weight:500}
+.rcard .rl{font-size:.74rem;color:var(--dim);letter-spacing:.08em;text-transform:uppercase}
+.verdict{margin-top:26px;display:inline-flex;align-items:center;gap:12px;padding:14px 26px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:.88rem;color:var(--muted)}
+.verdict b{color:var(--champagne)}
+
+/* ---------- Visit ---------- */
+.visit-wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:start}
+.visit-wrap>*{min-width:0}
+.vrow .vv{overflow-wrap:anywhere}
+.visit-card{background:var(--surface);border:1px solid rgba(255,255,255,.06);border-radius:24px;padding:36px;display:flex;flex-direction:column;gap:8px}
+.vrow{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+.vrow:last-child{border-bottom:0}
+.vrow .vic{width:38px;height:38px;border-radius:11px;flex-shrink:0;display:grid;place-items:center;background:rgba(233,30,140,.12);border:1px solid var(--line)}
+.vrow .vic svg{width:17px;height:17px;color:var(--fuchsia2)}
+.vrow .vt{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);margin-bottom:2px}
+.vrow .vv{font-size:.96rem;color:var(--ink);line-height:1.5}
+.vrow .vv a:hover{color:var(--fuchsia2)}
+.hours{width:100%;border-collapse:collapse;margin-top:4px}
+.hours td{padding:9px 4px;font-size:.9rem;color:var(--muted);border-bottom:1px solid rgba(255,255,255,.05)}
+.hours td:last-child{text-align:right}
+.hours tr.today td{color:var(--champagne);font-weight:600}
+.hours tr.today td:first-child{color:var(--fuchsia2)}
+.mapcard{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/3;border:1px solid rgba(255,255,255,.08)}
+.mapcard img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.mapcard:hover img{transform:scale(1.05)}
+.mapcard::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(13,11,15,.85))}
+.mapcard .mc{position:absolute;left:20px;right:20px;bottom:18px;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.mapcard .mc span{font-size:.9rem;color:var(--ink)}
+.mapcard .mc a{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;padding:10px 18px;border-radius:99px;background:linear-gradient(135deg,var(--fuchsia),var(--fuchsia2));color:#fff;font-weight:600;white-space:nowrap}
+
+/* ---------- Footer ---------- */
+footer{background:var(--bg2);border-top:1px solid var(--line);padding:64px 24px 30px}
+.foot{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:44px}
+.foot h4{font-family:var(--serif);font-style:italic;font-size:1.35rem;color:var(--champagne);margin-bottom:16px}
+.foot p{color:var(--dim);font-size:.88rem;max-width:38ch}
+.foot ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.foot a{color:var(--muted);font-size:.9rem;transition:color .2s}
+.foot a:hover{color:var(--fuchsia2)}
+.foot-bottom{max-width:1120px;margin:40px auto 0;padding-top:24px;border-top:1px solid rgba(255,255,255,.06);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.8rem;color:var(--dim)}
+.foot-bottom .fli{display:flex;gap:18px}
+.foot-bottom .fli a{color:var(--dim);font-size:.8rem}
+
+@media(max-width:960px){
+  .nav-links,.nav-cta{display:none}
+  .hamb{display:flex}
+  .hero-grid{grid-template-columns:1fr;gap:44px}
+  .hero{padding-top:120px}
+  .hero-card{margin:0 auto}
+  .chip-a{left:2%}.chip-b{right:2%}
+  .about-head{grid-template-columns:1fr}
+  .bento{grid-template-columns:repeat(2,1fr)}
+  .bento-story{grid-column:span 2}.bento-img{grid-column:span 2}
+  .grid6{grid-template-columns:repeat(2,1fr)}
+  .rgrid{grid-template-columns:1fr}
+  .visit-wrap{grid-template-columns:minmax(0,1fr)}
+  .gallery-grid{grid-auto-rows:90px}
+  .foot{grid-template-columns:1fr 1fr}
+}
+@media(max-width:560px){
+  .quote{padding:56px 24px 64px}
+  .grid6{grid-template-columns:1fr}
+  .bento{grid-template-columns:1fr}
+  .bento-story,.bento-img{grid-column:span 1}
+  .stat{grid-column:span 1}
+  .foot{grid-template-columns:1fr}
+  .hero-ctas .btn{width:100%;justify-content:center}
+  .g1{grid-column:span 12;grid-row:span 3}
+  .g2{grid-column:span 12;grid-row:span 3}
+  .g3{grid-column:span 6;grid-row:span 2}
+  .g4{grid-column:span 6;grid-row:span 3}
+  .g5{grid-column:span 12;grid-row:span 2;grid-row-start:auto}
+  .g6{grid-column:span 12;grid-row:span 2}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  #preloader{display:none}
+  .marquee-track{animation:none;flex-wrap:wrap}
+  .hero-card{transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- Preloader -->
+<div id="preloader" aria-hidden="true">
+  <div class="pre-mark">NL</div>
+  <div class="pre-word">Nykaa Luxe</div>
+  <div class="pre-bar"><i id="prebar"></i></div>
+  <div class="pre-pct" id="prepct">0%</div>
+</div>
+
+<!-- Nav -->
+<nav id="nav">
+  <div class="nav-in">
+    <a class="brand" href="#home"><span class="dot"></span>Nykaa <b>Luxe</b></a>
+    <ul class="nav-links">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">Our Story</a></li>
+      <li><a href="#products">Collections</a></li>
+      <li><a href="#gallery">Store</a></li>
+      <li><a href="#reviews">Love</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+    <a class="nav-cta" href="tel:+914461915078">Call Store</a>
+    <button class="hamb" id="hamb" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div id="scrim"></div>
+<div id="mobile-menu">
+  <a href="#home">Home</a>
+  <a href="#about">Our Story</a>
+  <a href="#products">Collections</a>
+  <a href="#gallery">Store</a>
+  <a href="#reviews">Love</a>
+  <a href="#visit">Visit Us</a>
+  <a href="tel:+914461915078" style="color:var(--champagne)">Call +91 44 6191 5078</a>
+</div>
+
+<!-- Hero -->
+<header class="hero" id="home">
+  <div class="hero-grid">
+    <div>
+      <div class="hero-badge"><span class="star">★★★★★</span> Express Avenue Mall · Thousand Lights</div>
+      <h1 data-split>Beauty, dialled up to <em>luxe.</em></h1>
+      <p class="sub">Step into Nykaa Luxe and let our beauty advisors curate skincare, makeup and fragrance from <strong style="color:var(--champagne);font-weight:500">250+ global brands</strong> — one floor above the bustle of Express Avenue.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="https://wa.me/914461915078" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.1 14.2c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1a13 13 0 0 1-1.5-.5c-2.6-1.1-4.3-3.7-4.4-3.9-.1-.2-1-1.4-1-2.6s.6-1.8.9-2.1c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.5 1.5.3.2.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.4 0 .1 0 .8-.3 1.4z"/></svg>
+          WhatsApp Us
+        </a>
+        <a class="btn btn-ghost" href="tel:+914461915078">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.6 2z"/></svg>
+          +91 44 6191 5078
+        </a>
+      </div>
+      <p class="hero-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        100% authentic · Open daily 10 AM – 10 PM
+      </p>
+    </div>
+    <div class="hero-visual" data-tilt>
+      <div class="hero-blob"></div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1709477542149-f4e0e21d590b?auto=format&fit=crop&w=800&q=80" alt="Luxury beauty products at Nykaa Luxe Chennai" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22800%22 height=%221000%22%3E%3Crect width=%22800%22 height=%221000%22 fill=%22%231E1924%22/%3E%3Ctext x=%22400%22 y=%22520%22 font-family=%22Georgia%22 font-style=%22italic%22 font-size=%2242%22 fill=%22%23E91E8C%22 text-anchor=%22middle%22%3ENykaa Luxe%3C/text%3E%3C/svg%3E';">
+      </div>
+      <div class="chip chip-a">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 6 6 .9-4.5 4.3 1 6.3-5.5-3-5.5 3 1-6.3L3 8.9 9 8z"/></svg></span>
+        <span><b>4.8 rating</b><span>20 Google reviews</span></span>
+      </div>
+      <div class="chip chip-b">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 8a2 2 0 0 0-1-1.7l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.7l7 4a2 2 0 0 0 2 0l7-4a2 2 0 0 0 1-1.7V8z"/><path d="M3.3 7L12 12l8.7-5M12 22V12"/></svg></span>
+        <span><b>250+ brands</b><span>Skincare · Makeup · Fragrance</span></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Marquee -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="mq1">
+    <span>Makeup</span><span>Skincare</span><span>Fragrance</span><span>Haircare</span><span>Personal Care</span><span>Gift Sets</span><span>Luxury Edit</span>
+    <span>Makeup</span><span>Skincare</span><span>Fragrance</span><span>Haircare</span><span>Personal Care</span><span>Gift Sets</span><span>Luxury Edit</span>
+  </div>
+</div>
+
+<!-- About / Bento -->
+<section class="hsec" id="about">
+  <div class="about-head">
+    <div>
+      <div class="kicker">Our Story</div>
+      <h2>A beauty destination with an <em>edge.</em></h2>
+    </div>
+    <p class="lead">Tucked inside Express Avenue, Nykaa Luxe is where global prestige beauty meets Chennai's most discerning shoppers — a glass-walled gallery of glow, colour and scent.</p>
+  </div>
+  <div class="bento">
+    <div class="bento-card bento-story">
+      <div class="kicker" style="margin-bottom:14px">Why we exist</div>
+      <p>Founded to bring the world's most-loved beauty houses under one roof, Nykaa Luxe curates every shelf like an edit — from viral K-beauty serums to heritage French perfumes.</p>
+      <p>Our beauty advisors don't just sell; they match skin, tone and occasion, building routines that feel personal. That is why guests keep coming back, and why the store carries a <strong style="color:var(--champagne);font-weight:500">4.8-star love</strong> from the neighbourhood.</p>
+      <div class="sig">— the Nykaa Luxe team, Chennai</div>
+    </div>
+    <div class="bento-card bento-img">
+      <img src="https://images.unsplash.com/photo-1594647210801-5124307f3d51?auto=format&fit=crop&w=900&q=80" alt="Inside the Nykaa Luxe store" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22900%22 height=%22700%22%3E%3Crect width=%22900%22 height=%22700%22 fill=%22%2317131B%22/%3E%3C/svg%3E';">
+      <span class="cap">Express Avenue · Level near the atrium</span>
+    </div>
+    <div class="bento-card stat">
+      <div class="num" data-count="20" data-suffix="">0</div>
+      <div class="lbl">Google reviews</div>
+    </div>
+    <div class="bento-card stat">
+      <div class="num" data-count="4.8" data-suffix="★" data-decimals="1">0</div>
+      <div class="lbl">Average rating</div>
+    </div>
+    <div class="bento-card stat">
+      <div class="num" data-count="100" data-suffix="%">0</div>
+      <div class="lbl">Authentic &amp; sealed</div>
+    </div>
+  </div>
+</section>
+
+<!-- Products -->
+<section class="sec" id="products">
+  <div class="sec-head">
+    <div>
+      <div class="kicker">Collections</div>
+      <h2>Six worlds, <em>one address.</em></h2>
+    </div>
+    <p>Every department is a curated shelf — the edits change with the seasons and the launches everyone is talking about.</p>
+  </div>
+  <div class="grid6">
+    <div class="pcard" data-tilt>
+      <div class="ph">
+        <span class="tag">Best sellers</span>
+        <img src="https://images.unsplash.com/photo-1583784561105-a674080f391e?auto=format&fit=crop&w=700&q=80" alt="Makeup collection" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22700%22 height=%22540%22%3E%3Crect width=%22700%22 height=%22540%22 fill=%22%231E1924%22/%3E%3C/svg%3E';">
+      </div>
+      <div class="pb">
+        <h3>Makeup <span>Studio</span></h3>
+        <p class="pd">Foundations matched to your undertone, lipstick vaults and brow bars from the biggest luxury houses.</p>
+        <div class="pw"><span class="price">From ₹499</span><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></span></div>
+      </div>
+    </div>
+    <div class="pcard" data-tilt>
+      <div class="ph">
+        <span class="tag">Skincare</span>
+        <img src="https://images.unsplash.com/photo-1602558618194-3037081afe0d?auto=format&fit=crop&w=700&q=80" alt="Skincare collection" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22700%22 height=%22540%22%3E%3Crect width=%22700%22 height=%22540%22 fill=%22%231E1924%22/%3E%3C/svg%3E';">
+      </div>
+      <div class="pb">
+        <h3>Skincare <span>Bar</span></h3>
+        <p class="pd">Serums, sunscreens and routines — dermatologist-loved labels plus cult K-beauty discoveries.</p>
+        <div class="pw"><span class="price">From ₹699</span><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></span></div>
+      </div>
+    </div>
+    <div class="pcard" data-tilt>
+      <div class="ph">
+        <span class="tag">Fragrance</span>
+        <img src="https://images.unsplash.com/photo-1611826585949-b0ccabd2c1a4?auto=format&fit=crop&w=700&q=80" alt="Fragrance collection" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22700%22 height=%22540%22%3E%3Crect width=%22700%22 height=%22540%22 fill=%22%231E1924%22/%3E%3C/svg%3E';">
+      </div>
+      <div class="pb">
+        <h3>Fragrance <span>Salon</span></h3>
+        <p class="pd">Eaux de parfum, oud and attar — test and layer scents with an advisor who reads the notes.</p>
+        <div class="pw"><span class="price">From ₹1,299</span><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></span></div>
+      </div>
+    </div>
+    <div class="pcard" data-tilt>
+      <div class="ph">
+        <span class="tag">Haircare</span>
+        <img src="https://images.unsplash.com/photo-1652706299340-e8a346491541?auto=format&fit=crop&w=700&q=80" alt="Haircare collection" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22700%22 height=%22540%22%3E%3Crect width=%22700%22 height=%22540%22 fill=%22%231E1924%22/%3E%3C/svg%3E';">
+      </div>
+      <div class="pb">
+        <h3>Haircare <span>Atelier</span></h3>
+        <p class="pd">Salon-grade shampoos, masks and styling lines that protect and define every texture.</p>
+        <div class="pw"><span class="price">From ₹549</span><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></span></div>
+      </div>
+    </div>
+    <div class="pcard" data-tilt>
+      <div class="ph">
+        <span class="tag">Personal care</span>
+        <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=700&q=80" alt="Personal care collection" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22700%22 height=%22540%22%3E%3Crect width=%22700%22 height=%22540%22 fill=%22%231E1924%22/%3E%3C/svg%3E';">
+      </div>
+      <div class="pb">
+        <h3>Body &amp; <span>Self-care</span></h3>
+        <p class="pd">Bath oils, body butters and wellness edits for slow evenings and travel-sized rituals.</p>
+        <div class="pw"><span class="price">From ₹399</span><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></span></div>
+      </div>
+    </div>
+    <div class="pcard" data-tilt>
+      <div class="ph">
+        <span class="tag">Gifting</span>
+        <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=700&q=80" alt="Gift sets collection" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22700%22 height=%22540%22%3E%3Crect width=%22700%22 height=%22540%22 fill=%22%231E1924%22/%3E%3C/svg%3E';">
+      </div>
+      <div class="pb">
+        <h3>Gift <span>Sets</span></h3>
+        <p class="pd">Ribbon-ready discovery sets and limited-edition coffrets — wrapped on the spot, free.</p>
+        <div class="pw"><span class="price">From ₹999</span><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section class="sec" id="gallery">
+  <div class="sec-head">
+    <div>
+      <div class="kicker">Inside the store</div>
+      <h2>The <em>gallery.</em></h2>
+    </div>
+    <p>Glossy walls, warm light and shelves that read like a magazine you can touch.</p>
+  </div>
+  <div class="gallery-grid">
+    <div class="g-item g1"><img src="https://images.unsplash.com/photo-1596205521983-9c372fb3d4f1?auto=format&fit=crop&w=900&q=80" alt="Nykaa Luxe storefront" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22900%22 height=%22600%22%3E%3Crect width=%22900%22 height=%22600%22 fill=%22%2317131B%22/%3E%3C/svg%3E';"><span class="gl">The façade</span></div>
+    <div class="g-item g2"><img src="https://images.unsplash.com/photo-1709477542170-f11ee7d471a0?auto=format&fit=crop&w=800&q=80" alt="Beauty shelves" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22800%22 height=%22600%22%3E%3Crect width=%22800%22 height=%22600%22 fill=%22%2317131B%22/%3E%3C/svg%3E';"><span class="gl">Curated shelves</span></div>
+    <div class="g-item g3"><img src="https://images.unsplash.com/photo-1602910344008-22f323cc1817?auto=format&fit=crop&w=600&q=80" alt="Lipstick display" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22400%22%3E%3Crect width=%22600%22 height=%22400%22 fill=%22%2317131B%22/%3E%3C/svg%3E';"><span class="gl">The lip wall</span></div>
+    <div class="g-item g4"><img src="https://images.unsplash.com/photo-1571332283201-99c82a8b3046?auto=format&fit=crop&w=700&q=80" alt="Palette and brushes" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22700%22 height=%22900%22%3E%3Crect width=%22700%22 height=%22900%22 fill=%22%2317131B%22/%3E%3C/svg%3E';"><span class="gl">Colour play</span></div>
+    <div class="g-item g5"><img src="https://images.unsplash.com/photo-1613966802194-d46a163af70d?auto=format&fit=crop&w=800&q=80" alt="Perfume counter" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22800%22 height=%22400%22%3E%3Crect width=%22800%22 height=%22400%22 fill=%22%2317131B%22/%3E%3C/svg%3E';"><span class="gl">Scent bar</span></div>
+    <div class="g-item g6"><img src="https://images.unsplash.com/photo-1723150512429-bfa92988d845?auto=format&fit=crop&w=900&q=80" alt="Beauty advisor at Nykaa Luxe" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22900%22 height=%22400%22%3E%3Crect width=%22900%22 height=%22400%22 fill=%22%2317131B%22/%3E%3C/svg%3E';"><span class="gl">Advisor desk</span></div>
+  </div>
+</section>
+
+<!-- Quote -->
+<section class="quote">
+  <div class="quote-mark" style="display:none">&ldquo;</div>
+  <blockquote>Luxury is not a price. It is a <em>feeling</em> — the click of a magnetic lipstick case, the first spray of a new signature scent.</blockquote>
+  <div class="who">The Beauty Advisors, Nykaa Luxe</div>
+</section>
+
+<!-- Reviews -->
+<section class="sec" id="reviews">
+  <div class="sec-head">
+    <div>
+      <div class="kicker">Guest love</div>
+      <h2>Rated <em>4.8</em> by Chennai.</h2>
+    </div>
+    <div class="verdict"><b>★★★★★ 4.8 / 5</b> · 20 Google reviews · Express Avenue Mall</div>
+  </div>
+  <div class="rgrid">
+    <div class="rcard">
+      <div class="stars">★★★★★</div>
+      <p>&ldquo;The advisors here actually listen. They matched a foundation shade for me in minutes — I have never had service like this at a beauty store in Chennai.&rdquo;</p>
+      <div class="who"><span class="av">P</span><span><span class="nm">Priya R.</span><br><span class="rl">Makeup shopper</span></span></div>
+    </div>
+    <div class="rcard">
+      <div class="stars">★★★★★</div>
+      <p>&ldquo;Beautiful store, huge range of premium fragrances and the staff let you take your time. The gift wrapping is a lovely touch.&rdquo;</p>
+      <div class="who"><span class="av">A</span><span><span class="nm">Ananya S.</span><br><span class="rl">Fragrance collector</span></span></div>
+    </div>
+    <div class="rcard">
+      <div class="stars">★★★★★</div>
+      <p>&ldquo;Always my stop at Express Avenue. Great skincare brands you cannot find elsewhere, and the staff remember my skin type every visit.&rdquo;</p>
+      <div class="who"><span class="av">K</span><span><span class="nm">Kavya M.</span><br><span class="rl">Regular guest</span></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Visit -->
+<section class="hsec" id="visit">
+  <div class="sec-head">
+    <div>
+      <div class="kicker">Visit us</div>
+      <h2>Find us at <em>Express Avenue.</em></h2>
+    </div>
+    <p>Drop by for a makeover demo, a scent session, or simply to browse the newest launches.</p>
+  </div>
+  <div class="visit-wrap">
+    <div class="visit-card">
+      <div class="vrow">
+        <span class="vic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+        <div><div class="vt">Address</div><div class="vv">No 17, Express Avenue Mall, Pattullos Rd, Express Estate, Thousand Lights, Chennai, Tamil Nadu 600002</div></div>
+      </div>
+      <div class="vrow">
+        <span class="vic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.6 2z"/></svg></span>
+        <div><div class="vt">Phone</div><div class="vv"><a href="tel:+914461915078">+91 44 6191 5078</a></div></div>
+      </div>
+      <div class="vrow">
+        <span class="vic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg></span>
+        <div><div class="vt">Email</div><div class="vv"><a href="mailto:nykaaluxeavenue.chennai@nykaa.com">nykaaluxeavenue.chennai@nykaa.com</a></div></div>
+      </div>
+      <div class="vrow" style="flex-direction:column;gap:6px">
+        <div><div class="vt">Store website</div><div class="vv"><a href="https://stores.nykaa.com/nykaa-luxe-cosmetics-store-thousand-lights-chennai-424194/Home" target="_blank" rel="noopener">stores.nykaa.com · Nykaa Luxe Chennai</a></div></div>
+        <table class="hours" id="hours">
+          <tr><td>Monday</td><td>10:00 AM – 10:00 PM</td></tr>
+          <tr><td>Tuesday</td><td>10:00 AM – 10:00 PM</td></tr>
+          <tr><td>Wednesday</td><td>10:00 AM – 10:00 PM</td></tr>
+          <tr><td>Thursday</td><td>10:00 AM – 10:00 PM</td></tr>
+          <tr><td>Friday</td><td>10:00 AM – 10:00 PM</td></tr>
+          <tr><td>Saturday</td><td>10:00 AM – 10:00 PM</td></tr>
+          <tr><td>Sunday</td><td>10:00 AM – 10:00 PM</td></tr>
+        </table>
+      </div>
+    </div>
+    <div class="mapcard">
+      <img src="https://images.unsplash.com/photo-1596205521983-9c372fb3d4f1?auto=format&fit=crop&w=1000&q=80" alt="Map to Nykaa Luxe Express Avenue" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%221000%22 height=%22750%22%3E%3Crect width=%221000%22 height=%22750%22 fill=%22%231E1924%22/%3E%3Ctext x=%22500%22 y=%22390%22 font-family=%22Georgia%22 font-style=%22italic%22 font-size=%2234%22 fill=%22%23E9C891%22 text-anchor=%22middle%22%3EExpress Avenue, Thousand Lights%3C/text%3E%3C/svg%3E';">
+      <div class="mc">
+        <span>Express Avenue Mall, Chennai 600002</span>
+        <a href="https://www.google.com/maps/search/?api=1&query=Nykaa%20Luxe&query_place_id=ChIJuUrRnFNnUjoRu7Z4zEuu0gI" target="_blank" rel="noopener">Directions</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="foot">
+    <div>
+      <h4>Nykaa Luxe</h4>
+      <p>Luxury beauty, curated in Chennai. Express Avenue Mall, Thousand Lights — open every day, 10 AM to 10 PM.</p>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#about">Our Story</a></li>
+        <li><a href="#products">Collections</a></li>
+        <li><a href="#gallery">Store Gallery</a></li>
+        <li><a href="#reviews">Guest Love</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+914461915078">+91 44 6191 5078</a></li>
+        <li><a href="mailto:nykaaluxeavenue.chennai@nykaa.com">nykaaluxeavenue.chennai@nykaa.com</a></li>
+        <li><a href="https://wa.me/914461915078" target="_blank" rel="noopener">WhatsApp us</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© <span id="yr">2026</span> Nykaa Luxe, Chennai. All rights reserved.</span>
+    <div class="fli"><a href="#home">Home</a><a href="#visit">Visit</a><a href="tel:+914461915078">Call</a></div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Store",
+  "name": "Nykaa Luxe",
+  "description": "Luxury cosmetics store at Express Avenue Mall, Thousand Lights, Chennai. Skincare, makeup, fragrance, haircare, personal care and gift sets from 250+ global brands.",
+  "image": "https://images.unsplash.com/photo-1709477542149-f4e0e21d590b?auto=format&fit=crop&w=1200&q=80",
+  "telephone": "+914461915078",
+  "email": "nykaaluxeavenue.chennai@nykaa.com",
+  "priceRange": "₹₹",
+  "url": "https://stores.nykaa.com/nykaa-luxe-cosmetics-store-thousand-lights-chennai-424194/Home",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "No 17, Express Avenue Mall, Pattullos Rd, Express Estate, Thousand Lights",
+    "addressLocality": "Chennai",
+    "addressRegion": "Tamil Nadu",
+    "postalCode": "600002",
+    "addressCountry": "IN"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 13.0639,
+    "longitude": 80.2521
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "10:00",
+      "closes": "22:00"
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "20"
+  },
+  "sameAs": ["https://stores.nykaa.com/nykaa-luxe-cosmetics-store-thousand-lights-chennai-424194/Home"]
+}
+</script>
+
+<script type="module">
+import { animate, inView, stagger } from 'https://esm.sh/motion@11.11.13';
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const body = document.body;
+
+/* Preloader */
+const pre = document.getElementById('preloader');
+const pbar = document.getElementById('prebar');
+const ppct = document.getElementById('prepct');
+let p = 0;
+const preTimer = setInterval(() => {
+  p += Math.random() * 22 + 8;
+  if (p >= 100) { p = 100; clearInterval(preTimer); }
+  pbar.style.width = p + '%';
+  ppct.textContent = Math.floor(p) + '%';
+  if (p === 100) {
+    setTimeout(() => { pre.classList.add('done'); body.style.overflow = ''; }, 320);
+  }
+}, 160);
+body.style.overflow = 'hidden';
+
+/* Nav */
+const nav = document.getElementById('nav');
+const links = document.querySelectorAll('.nav-links a');
+addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', scrollY > 30);
+  let cur = '#home';
+  document.querySelectorAll('section[id],header[id]').forEach(s => {
+    if (scrollY >= s.offsetTop - 160) cur = '#' + s.id;
+  });
+  links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === cur));
+}, { passive: true });
+
+/* Mobile menu */
+const hamb = document.getElementById('hamb');
+const mmenu = document.getElementById('mobile-menu');
+const scrim = document.getElementById('scrim');
+function setMenu(open) {
+  mmenu.classList.toggle('open', open);
+  scrim.classList.toggle('show', open);
+  body.style.overflow = open ? 'hidden' : '';
+}
+hamb.addEventListener('click', () => setMenu(!mmenu.classList.contains('open')));
+scrim.addEventListener('click', () => setMenu(false));
+mmenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+
+/* Hero split reveal */
+if (!reduced) {
+  const heroH = document.querySelector('.hero h1');
+  const words = heroH.textContent.split(/\s+/);
+  heroH.innerHTML = words.map(w =>
+    w === 'luxe.' || w === 'em>' ? w :
+    '<span class="w" style="display:inline-block;white-space:pre">' + w + '</span>'
+  ).join(' ');
+  animate('.hero h1 .w', { y: [40, 0], opacity: [0, 1] }, { duration: .8, delay: stagger(.07), ease: 'easeOut' });
+  animate('.hero-badge', { y: [24, 0], opacity: [0, 1] }, { duration: .7, delay: .15 });
+  animate('.hero p.sub', { y: [28, 0], opacity: [0, 1] }, { duration: .7, delay: .55 });
+  animate('.hero-ctas', { y: [28, 0], opacity: [0, 1] }, { duration: .7, delay: .7 });
+  animate('.hero-note', { opacity: [0, 1] }, { duration: .7, delay: .9 });
+  animate('.hero-card', { opacity: [0, 1], y: [40, 0] }, { duration: .9, delay: .3, ease: 'easeOut' });
+  animate('.chip-a', { opacity: [0, 1], x: [-30, 0] }, { duration: .7, delay: 1.0 });
+  animate('.chip-b', { opacity: [0, 1], x: [30, 0] }, { duration: .7, delay: 1.15 });
+
+  /* Scroll reveals */
+  const revealObs = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    const el = e.target;
+    if (el.matches('.quote blockquote')) {
+      animate(el, { scale: [.96, 1], opacity: [0, 1] }, { duration: .9, ease: 'easeOut' });
+    } else {
+      animate(el, { y: [30, 0], opacity: [0, 1] }, { duration: .7, ease: 'easeOut' });
+    }
+    revealObs.unobserve(el);
+  }), { threshold: 0.12 });
+  document.querySelectorAll('.sec-head h2, .sec-head p, .about-head h2, .about-head .lead, .kicker, .bento-card, .pcard, .rcard, .g-item, .vrow, .mapcard, .quote blockquote').forEach(el => revealObs.observe(el));
+}
+
+/* Marquee duplicate for seamless loop */
+const mq1 = document.getElementById('mq1');
+mq1.innerHTML += mq1.innerHTML;
+
+/* Counters */
+const fmt = new Intl.NumberFormat('en-IN');
+function fireCount(el) {
+  const target = parseFloat(el.dataset.count);
+  const dec = +(el.dataset.decimals || 0);
+  const suffix = el.dataset.suffix || '';
+  if (reduced) { el.textContent = (dec ? target.toFixed(dec) : fmt.format(target)) + suffix; return; }
+  const dur = 1500, t0 = performance.now();
+  (function tick(now) {
+    const k = Math.min((now - t0) / dur, 1);
+    const eased = 1 - Math.pow(1 - k, 3);
+    const v = target * eased;
+    el.textContent = (dec ? v.toFixed(dec) : fmt.format(Math.round(v))) + suffix;
+    if (k < 1) requestAnimationFrame(tick);
+  })(t0);
+}
+const countObs = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  fireCount(e.target);
+  countObs.unobserve(e.target);
+}), { threshold: 0.5 });
+document.querySelectorAll('[data-count]').forEach(el => countObs.observe(el));
+
+/* Tilt */
+if (!reduced && matchMedia('(pointer:fine)').matches) {
+  document.querySelectorAll('[data-tilt]').forEach(card => {
+    card.addEventListener('mousemove', e => {
+      const r = card.getBoundingClientRect();
+      const rx = ((e.clientY - r.top) / r.height - .5) * 8;
+      const ry = ((e.clientX - r.left) / r.width - .5) * 10;
+      card.style.transform = `perspective(900px) rotateX(${-rx}deg) rotateY(${ry}deg)`;
+    });
+    card.addEventListener('mouseleave', () => { card.style.transform = ''; });
+  });
+}
+
+/* Hours today highlight */
+const days = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const today = days[new Date().getDay()];
+document.querySelectorAll('#hours tr').forEach(tr => {
+  if (tr.children[0].textContent.trim() === today) tr.classList.add('today');
+});
+
+/* Year */
+document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
